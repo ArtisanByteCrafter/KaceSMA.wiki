@@ -92,6 +92,16 @@ category           : @{id=1; name=Queue Name::Category Name}
 sla_dates          : {}
 
 ````
+
+**Get-SmaServiceDeskQueue**
+
+Retrieve information about categories within a queue whose ID is 1.
+
+```powershell
+$queryparameters = "?shaping= categories all"
+
+Get-SmaServiceDeskQueue -Server https://kace.example.com -Credential (Get-Credential) -QueueID 1 -QueryParameters $queryparameters
+```
 ** Scripting Examples**
 ---
 
