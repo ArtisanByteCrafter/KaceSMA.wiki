@@ -23,7 +23,7 @@ A: Be default, the count will return all possible results, even if they are not 
 ---
 A: Yes. To store credentials to retrive in the script, i recommend one of two methods (Windows):
 
-* The [Data Protection API] (https://docs.microsoft.com/en-us/dotnet/standard/security/how-to-use-data-protection) method - This stores your credentials in an encrypted object, only decryptable by your current user account on your current machine. 
+* The [Data Protection API](https://docs.microsoft.com/en-us/dotnet/standard/security/how-to-use-data-protection) method - This stores your credentials in an encrypted object, only decryptable by your current user account on your current machine. 
 
     * Store your credentials in a credential object:
     
