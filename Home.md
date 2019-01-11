@@ -10,3 +10,4 @@ Example Requests
 * [Inventory Endpoint](https://github.com/artvandelay440/KaceSMA/wiki/Inventory-Endpoints)
 * [Service Desk Endpoint](https://github.com/artvandelay440/KaceSMA/wiki/Service-Desk-Endpoints)
 * [Scripting Endpoint](https://github.com/artvandelay440/KaceSMA/wiki/Scripting-Endpoints)
+* [Reporting Endpoint](https://github.com/artvandelay440/KaceSMA/wiki/Reporting-Endpoint)
