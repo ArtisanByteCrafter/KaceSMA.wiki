@@ -1,4 +1,4 @@
-**New-SmaServiceDeskTicket**
+**Create a new ticket**
 
 Create a new Service Desk ticket with `New-SmaServiceDeskTicket`. This will submit a new ticket for an SMA user with an ID of 1 into a Service Desk queue with an ID of 1 and a category with an ID of 1234.
 
@@ -21,9 +21,9 @@ $NewTicket = @{
 New-SmaServiceDeskTicket -Server 'https://kace.example.com' -Credential (Get-Credential) -Body $NewTicket
 ```
 
-**Get-SmaServiceDeskTicket**
+**Get information about a ticket**
 
-Get information about a service desk ticket, with parameter shaping:
+Get information about a service desk ticket with ID 1234, with parameter shaping:
 
 ````powershell
 PS $queryparameters = "?shaping= hd_ticket all,status limited,owner limited,submitter limited,category limited"
@@ -50,7 +50,7 @@ category           : @{id=1; name=Queue Name::Category Name}
 sla_dates          : {}
 
 ````
-**Set-SmaServiceDeskTicket**
+**Update a ticket's custom fields**
 
 Updates two custom attributes of a ticket with an ID of 1234
 
@@ -60,6 +60,22 @@ $Body = @{
         @{
             'custom_1' = "text for custom_1"
             'custom_2' = "text for custom_2"
+        }
+    )
+}
+
+Set-SmaServiceDeskTicket -TicketID 1234  -Body $Body -Server https://kace.example.com -Credential (Get-Credential)
+````
+
+**Update a ticket's status**
+
+Change the status of a ticket with ID 1234. You will need to get the ID of the status you want to change to. You can use `Get-SmaServiceDeskTicket` with query parameters `?shaping=hd_ticket limited,status all` to do this against a ticket already in that state.
+
+````powershell
+$Body = @{
+    'Tickets' = @(
+        @{
+            status = 123 # where 123 is the ID of the desired status
         }
     )
 }
