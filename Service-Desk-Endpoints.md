@@ -50,6 +50,22 @@ category           : @{id=1; name=Queue Name::Category Name}
 sla_dates          : {}
 
 ````
+**Set-SmaServiceDeskTicket**
+
+Updates attributes of a ticket with an ID of 1234
+
+````powershell
+$Body = @{
+    'Tickets' = @(
+        @{
+            'custom_1' = "text for custom_1"
+            'custom_2' = "text for custom_2"
+        }
+    )
+}
+
+Set-SmaServiceDeskTicket -TicketID 1234  -Body $Body -Server https://kace.example.com -Credential (Get-Credential)
+````
 
 **Get-SmaServiceDeskQueue**
 
