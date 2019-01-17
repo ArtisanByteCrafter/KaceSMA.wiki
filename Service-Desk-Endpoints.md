@@ -52,7 +52,7 @@ sla_dates          : {}
 ````
 **Set-SmaServiceDeskTicket**
 
-Updates attributes of a ticket with an ID of 1234
+Updates two custom attributes of a ticket with an ID of 1234
 
 ````powershell
 $Body = @{
