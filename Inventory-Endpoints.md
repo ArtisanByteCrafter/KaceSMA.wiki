@@ -33,3 +33,21 @@ $result = Get-SmaSoftwareInventory -Server https://kace.example.com -Org Default
 
 $result.Software | Select Name,Display_Version,Uninstall_String
 ```
+
+**Update a machine's notes field.**
+
+This example puts the current date/time into the notes field for a machine with ID 1234.
+
+```powershell
+$Body = @{
+    'Machines' = @(
+        @{
+            'id' = 1234
+            'notes' = ((Get-Date).tostring())
+
+        }
+    )
+}
+
+Set-SmaMachineInventory -Server 'https://kace.example.com' -Credential (Get-Credential) -Body $Body -MachineID 1234
+```
