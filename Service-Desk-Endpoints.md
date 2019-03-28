@@ -67,6 +67,20 @@ $Body = @{
 Set-SmaServiceDeskTicket -TicketID 1234  -Body $Body -Server https://kace.example.com -Credential (Get-Credential)
 ````
 
+**Change a ticket resolution to 'closed on <current date/time>**
+
+```powershell
+$Body = @{
+    'Tickets' = @(
+        @{
+            'resolution' = "closed on $(Get-Date)"
+        }
+    )
+}
+
+Set-SmaServiceDeskTicket -TicketID 1234 -Body $Body -Server https://kace.example.com -Credential (Get-Credential)
+```
+
 **Update a ticket's status**
 
 Change the status of a ticket with ID 1234. You will need to get the ID of the status you want to change to. You can use `Get-SmaServiceDeskTicket` with query parameters `?shaping=hd_ticket limited,status all` to do this against a ticket already in that state.
