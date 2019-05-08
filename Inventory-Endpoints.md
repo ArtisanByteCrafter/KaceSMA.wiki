@@ -2,6 +2,7 @@ Inventory Examples:
 ---
 
 **Return all software on all machines**
+
 This will return machine objects with a Software property that includes all software installed on them.
 
 ```powersshell
