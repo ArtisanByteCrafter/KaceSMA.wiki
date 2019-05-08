@@ -1,6 +1,31 @@
 Inventory Examples:
 ---
 
+**Return all software on all machines**
+This will return machine objects with a Software property that includes all software installed on them.
+
+```powersshell
+$InvokeParams = @{
+    Server = 'https://kace.example.com'
+    Org = 'Default'
+    Credential = (Get-Credential)
+    QueryParameters = "?shaping=machine limited,software limited"
+}
+
+$Query = Get-SmaMachineInventory @InvokeParams
+
+$Results = Foreach ($Computer in $Query.Machines) {
+    [PSCustomObject]@{
+        ComputerName = $Computer.Name
+        KaceID = $Computer.ID
+        Software =($Computer.Software.Display_name) -join ','
+    }
+}
+
+$Results
+
+```
+
 **Return Machines with Encryption status of "Fully Encrypted"**
 
 ```powershell
