@@ -5,6 +5,7 @@ The `-QueryParameters` Parameter is used when appending filters,sorting,paging l
 > **As a best practice**, *consider the type of information you want to receive and include it as a shaping parameter. If all you need is a computer name and/or ID, include the query parameter* `?shaping=machine limited`. *You can still filter on additional criteria, but performance is improved by not retrieving useless fields.*
 
 Frequently Asked Questions
+---
 Visit our [FAQ page](https://github.com/ArtisanByteCrafter/KaceSMA/wiki/FAQ) for common questions and tips.
 
 Example Requests
