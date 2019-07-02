@@ -38,6 +38,6 @@ A: Yes. To store credentials to retrive in the script, i recommend one of two me
 
 * The [CredentialManager Powershell Module](https://www.powershellgallery.com/packages/CredentialManager/2.0) can utilize the Windows Credential Store to securely store and retrieve credential objects. Refer to their documentation on setting this up. (It works fantastic.)
 
-**Q: Set-SmaMachineInventory triggers a client-side inventory?
+**Q: Set-SmaMachineInventory triggers a client-side inventory?**
 ---
 A: This is by design of the appliance, and is not caused by the Powershell module itself. The SMA sees a change of machine inventory as a change of the inventory on the endpoint itself and attempts to reconcile itself. This could have undesired consequences if the machine in question is offline when it's inventory record is updated. For example, LDAP smart labels are dropped until the machine checks in again. Use this cmdlet accordingly.
