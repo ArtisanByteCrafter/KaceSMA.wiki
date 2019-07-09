@@ -1,6 +1,6 @@
 **Update an existing asset**
 
-This example updates the field 'field_10000' with string 'My String' on asset with ID 1234.
+This example updates the field `field_10000` with string `'My String'` on asset with ID 1234.
 Get asset field identities using Get-SmaAsset on a similar asset if needed.
 
 
