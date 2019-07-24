@@ -6,7 +6,7 @@ The following endpoint will reveal the fields available to set. It returns objec
 $Params = @{
     Server     = 'https://kace.example.com'
     Org        = 'Default'
-    Credential = (Get-Credential
+    Credential = (Get-Credential)
     QueueID = '1' # Change this to the queue ID you want to submit to
 }
 $Query = Get-SmaServiceDeskQueueField @Params
