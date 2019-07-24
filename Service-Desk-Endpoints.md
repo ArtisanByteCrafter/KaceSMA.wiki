@@ -1,3 +1,19 @@
+**How can i see what fields are available to set on new ticket creation?**
+
+The following endpoint will reveal the fields available to set. It returns objects with a `jsonKey` property you can use in `New-SmaServiceDeskTicket` (below)
+
+```powershell
+$Params = @{
+    Server     = 'https://kace.example.com'
+    Org        = 'Default'
+    Credential = (Get-Credential
+    QueueID = '1' # Change this to the queue ID you want to submit to
+}
+$Query = Get-SmaServiceDeskQueueField @Params
+
+$Query.Fields
+```
+
 **Create a new ticket**
 
 Create a new Service Desk ticket with `New-SmaServiceDeskTicket`. This will submit a new ticket for an SMA user with an ID of 1 into a Service Desk queue with an ID of 1 and a category with an ID of 1234.
