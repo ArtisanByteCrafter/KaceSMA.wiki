@@ -2,6 +2,8 @@
 
 The following endpoint will reveal the fields available to set. It returns objects with a `jsonKey` property you can use in `New-SmaServiceDeskTicket` (below)
 
+> Note: Modify Queue ID and Org parameters as needed.
+
 ```powershell
 $Params = @{
     Server     = 'https://kace.example.com'
