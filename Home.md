@@ -8,10 +8,6 @@ Frequently Asked Questions
 ---
 Visit our [FAQ page](https://github.com/ArtisanByteCrafter/KaceSMA/wiki/FAQ) for common questions and tips.
 
-Example Requests
+Help Docs
 ---
-* [Inventory Endpoint](https://github.com/artvandelay440/KaceSMA/wiki/Inventory-Endpoints)
-* [Asset Endpoint](https://github.com/ArtisanByteCrafter/KaceSMA/wiki/Asset-Endpoint)
-* [Service Desk Endpoint](https://github.com/artvandelay440/KaceSMA/wiki/Service-Desk-Endpoints)
-* [Scripting Endpoint](https://github.com/artvandelay440/KaceSMA/wiki/Scripting-Endpoints)
-* [Reporting Endpoint](https://github.com/artvandelay440/KaceSMA/wiki/Reporting-Endpoint)
+Located in the `/docs` folder 😄  
