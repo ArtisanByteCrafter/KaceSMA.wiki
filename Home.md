@@ -11,3 +11,40 @@ Visit our [FAQ page](https://github.com/ArtisanByteCrafter/KaceSMA/wiki/FAQ) for
 Help Docs
 ---
 Located in the `/docs` folder 😄  
+
+Query Parameter Examples
+---
+
+**Get-SmaMachineInventory**
+
+_get machines that have fully encrypted bitlocker volumes:_
+
+```
+"?shaping=machine limited&filtering=machine_bitlocker_volume.conversion_status eq fully encrypted"
+```
+
+_get machines with the software title 'arduino' installed:_
+
+```
+"?filtering=software.name eq arduino"
+```
+
+_get machines belonging to the smart label `D - SmartLabel - Test`_
+
+```
+"?shaping=machine all&paging=limit ALL&filtering=label.name eq D - SmartLabel - Test"
+```
+
+_get the registry uninstall strings for all Software Inventory products whose name contains 'vmware'_
+
+```
+"?paging=limit ALL&shaping=software ALL&filtering=software.name co vmware"
+```
+
+**Get-SmaServiceDeskTicket**
+
+_return additional ticket information_
+
+```
+"?shaping= hd_ticket all,status limited,owner limited,submitter limited,category limited"
+```
